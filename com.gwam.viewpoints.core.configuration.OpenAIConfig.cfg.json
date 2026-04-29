@@ -1,0 +1,12 @@
+{
+  "clientId": "ec76fc18-801c-4fb0-8181-4a21ac04c008",
+  "blacklist": [
+    "attractive, cute, beautiful, beauty, pretty, handsome, caucasian, unattractive, gorgeous"
+  ],
+  "clientSecret": "{93bcb811d570fd70f4cab44565629e255b6c0e0f1dd19defc12b1b7c4a3aece21543ea42c422188d38d1c8e7802de031c14c6a0a8622fd1df8b543a0a6b53595}",
+  "model": "gpt-5",
+  "endPoint": "https://gwam-api.manulife.com/genai/cae/openai/prod/openai/deployments/gpt-5/chat/completions",
+  "scope": "https://cognitiveservices.azure.com/.default",
+  "apiVersion": "2025-04-01-preview",
+  "tokenEndpoint": "https://login.microsoftonline.com/5d3e2773-e07f-4432-a630-1a0f68a28a05/oauth2/v2.0/token"
+}
